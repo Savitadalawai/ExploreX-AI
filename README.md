@@ -1,75 +1,16 @@
-🚀 ExploreX-AI
+# React + Vite
 
-ExploreX-AI is an AI-powered project designed to provide intelligent and interactive solutions through the power of Artificial Intelligence.
+This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
-📌 About the Project
+Currently, two official plugins are available:
 
-ExploreX-AI aims to make information discovery and exploration smarter, faster, and more accessible using AI-based technologies.
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-✨ Features
-AI-powered functionality
-User-friendly interface
-Interactive user experience
-Intelligent information processing
-Scalable project architecture
-🛠️ Technologies Used
+## React Compiler
 
-Add the technologies and frameworks used in this project.
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-Frontend: [Add frontend technology]
-Backend: [Add backend technology]
-Programming Language: [Add language]
-AI/ML: [Add AI technology]
-Database: [Add database]
-📂 Project Structure
-text
-ExploreX-AI/
-│
-├── README.md
-├── frontend/
-├── backend/
-├── assets/
-└── requirements.txt
+## Expanding the Oxlint configuration
 
-
-Update the structure according to your actual project files.
-
-⚙️ Installation and Setup
-Clone the repository:
-bash
-git clone <repository-url>
-
-Navigate to the project directory:
-bash
-cd ExploreX-AI
-
-Install the required dependencies according to your project configuration.
-Run the application using the appropriate start command.
-▶️ Usage
-Set up the required dependencies.
-Configure the necessary environment variables.
-Start the application.
-Explore the available features.
-🔮 Future Enhancements
-Improve AI capabilities.
-Add more interactive features.
-Enhance user experience.
-Optimize application performance.
-Introduce additional functionalities.
-🤝 Contributing
-
-Contributions are welcome!
-
-Fork the repository.
-Create a new branch.
-Make your changes.
-Submit a pull request.
-📄 License
-
-This project is available for educational and development purposes. Add an appropriate open-source license if applicable.
-
-👨‍💻 Author
-
-ExploreX-AI Team
-
-⭐ If you find this project interesting, consider giving it a star on GitHub!
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
