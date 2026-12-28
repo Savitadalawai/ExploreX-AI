@@ -1,16 +1,22 @@
-# React + Vite
+# ExploreX-AI – AI Powered Travel Guide Chatbot
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+ExploreX-AI is an AI-powered travel guide chatbot designed to help users explore new destinations and plan their trips easily. It provides travel-related information, suggests popular tourist destinations, and helps users discover interesting places.
 
-Currently, two official plugins are available:
+The main goal of ExploreX-AI is to make travel planning simple, smart, and convenient using Artificial Intelligence.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Key Features
+- AI-powered travel assistance.
+- Travel destination suggestions.
+- Tourist place information.
+- Easy-to-use chatbot interface.
+- Quick answers to travel-related questions.
 
-## React Compiler
+### Technologies Used
+- HTML
+- CSS
+- JavaScript
+- React
+- Artificial Intelligence
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### Project Name
+ExploreX-AI
